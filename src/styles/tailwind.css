@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #2C5F5D; /* teal-700 - Deep teal conveying trust and stability */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #7A9E9F; /* teal-400 - Soft sage supporting gentle authority */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #D4A574; /* amber-400 - Warm gold for hope and action moments */
+    --color-accent-foreground: #2D3748; /* gray-800 */
+    
+    /* Background Colors */
+    --color-background: #FEFCFA; /* warmGray-50 - Cream white reducing screen glare stress */
+    --color-foreground: #2D3748; /* gray-800 - Charcoal for comfortable extended reading */
+    
+    /* Surface Colors */
+    --color-card: #F7F5F3; /* warmGray-100 - Subtle warmth for card and section backgrounds */
+    --color-card-foreground: #2D3748; /* gray-800 */
+    
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2D3748; /* gray-800 */
+    
+    /* Muted Colors */
+    --color-muted: #E8E2D8; /* warmGray-200 - Gentle beige establishing credibility */
+    --color-muted-foreground: #4A5568; /* gray-600 - Medium gray for clear information hierarchy */
+    
+    /* Border & Input */
+    --color-border: #E2E8F0; /* gray-200 */
+    --color-input: #E2E8F0; /* gray-200 */
+    --color-ring: #2C5F5D; /* teal-700 */
+    
+    /* Status Colors */
+    --color-success: #48BB78; /* green-500 - Gentle green for positive reinforcement */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    --color-warning: #ED8936; /* orange-500 - Warm orange for urgency without panic */
+    --color-warning-foreground: #FFFFFF; /* white */
+    
+    --color-error: #E53E3E; /* red-500 - Compassionate red for helpful concern */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    --color-destructive: #E53E3E; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Brand Colors */
+    --color-brand-primary: #8B755D; /* brown-600 - Warm earth tone communicating grounded strength */
+    --color-brand-secondary: #F8F6F3; /* warmGray-50 - Soft cream creating emotional safety */
+    --color-brand-accent: #C17B47; /* orange-700 - Warm copper inspiring confidence and action */
+    --color-brand-trust: #E8E2D8; /* warmGray-200 - Gentle beige establishing credibility */
+    
+    /* Text Colors */
+    --color-text-primary: #2C2A27; /* gray-900 - Warm charcoal providing readability */
+    --color-text-secondary: #6B6762; /* gray-500 - Soft gray for supporting information */
+    
+    /* Conversion CTA */
+    --color-cta: #D4926B; /* orange-400 - Optimized warm orange balancing urgency with approachability */
+    --color-cta-foreground: #FFFFFF; /* white */
+    
+    /* Spacing */
+    --spacing-base: 0.5rem; /* 8px base unit */
+    
+    /* Border Radius */
+    --radius-sm: 0.5rem; /* 8px */
+    --radius-md: 0.75rem; /* 12px */
+    --radius-lg: 1.5rem; /* 24px */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Source Serif Pro', serif;
+  }
+  
+  body, p, span, div {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  button {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  blockquote, .testimonial {
+    font-family: 'Crimson Text', serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .shadow-warm {
+    box-shadow: 0 4px 20px rgba(44, 95, 93, 0.08);
+  }
+  
+  .shadow-warm-lg {
+    box-shadow: 0 8px 30px rgba(44, 95, 93, 0.15);
+  }
+  
+  .shadow-brand {
+    box-shadow: 0 4px 16px rgba(139, 117, 93, 0.12);
+  }
+  
+  .transition-gentle {
+    transition: all 0.3s ease-out;
+  }
+  
+  .transition-therapeutic {
+    transition: all 0.4s ease-out;
+  }
+}
